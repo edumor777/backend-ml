@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @RestController
 @RequestMapping("/api/v1/clientes")//mapero general de cliente
-@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
+//@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
 @RequiredArgsConstructor
 
 public class ClienteController {

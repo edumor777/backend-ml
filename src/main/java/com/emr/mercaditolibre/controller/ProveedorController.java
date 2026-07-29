@@ -20,7 +20,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @RestController
 @RequestMapping("/api/v1/proveedores")//mapero general de proveedor
-@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
+//@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
 @RequiredArgsConstructor
 public class ProveedorController {
     private final ProveedorService servicio;

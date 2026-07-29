@@ -21,7 +21,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @RestController
 @RequestMapping("/api/v1/categorias")//mapero general de la categoria
-@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
+//@CrossOrigin(origins = "http://localhost:5173")//permiso a reacti
 @RequiredArgsConstructor
 public class CategoriaController {
     private final CategoriaService servicio;

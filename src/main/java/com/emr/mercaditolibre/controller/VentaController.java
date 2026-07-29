@@ -29,7 +29,7 @@ import com.emr.mercaditolibre.service.VentaService;
 
 @RestController
 @RequestMapping("/api/v1/ventas")
-@CrossOrigin(origins = "http://localhost:5173")
+//@CrossOrigin(origins = "http://localhost:5173")
 public class VentaController {
 
     private final VentaService servicio;

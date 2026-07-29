@@ -21,7 +21,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 
 @RestController
 @RequestMapping("/api/v1/detalle_venta")//mapero general de los detalles de venta
-@CrossOrigin(origins = "https://localhost:5173")//permiso a reacti
+//@CrossOrigin(origins = "https://localhost:5173")//permiso a reacti
 @RequiredArgsConstructor
 
 public class DetalleVentaController {
