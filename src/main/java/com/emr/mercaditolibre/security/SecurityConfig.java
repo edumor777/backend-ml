@@ -189,6 +189,9 @@ public class SecurityConfig {
                     "ROLE_ADMIN"
                 )
 
+                .requestMatchers("/api/v1/admin/**")
+                .hasAuthority("ROLE_ADMIN")
+
                 .anyRequest().authenticated()
             );
 
